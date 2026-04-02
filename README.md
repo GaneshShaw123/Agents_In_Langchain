@@ -1,4 +1,3 @@
-### Video Tutorial: https://youtu.be/FQyrd26U3MU
 
 ## Environment setup:
 
